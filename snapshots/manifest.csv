@@ -1083,3 +1083,7 @@ fd_fixtures,2026-12-17T18:32:53Z,https://www.football-data.co.uk/fixtures.csv,20
 fd_e0_2627,2026-12-17T18:32:54Z,https://www.football-data.co.uk/mmz4281/2627/E0.csv,200,73404,945f5a52692e63ecbb6eb228ef0678b9302571b8328674b7c0d56b4be224a610,150,0,,
 fpl_bootstrap_compact,2026-12-17T18:32:54Z,https://fantasy.premierleague.com/api/bootstrap-static/,200,89897,e25994b02fc4a09e02c803fdb9b5211cc1618bda2149d15df34ac087faee1056,683,1,snapshots/fpl_bootstrap_compact/fpl_bootstrap_compact_20261217T183254Z.csv,gw=15 finished=True next_deadline=2026-12-19T11:00:00Z
 fpl_fixtures,2026-12-17T18:32:54Z,https://fantasy.premierleague.com/api/fixtures/,200,460914,77098d09cc2884d3f81ad8bd6c1ae0af8624f92206bb2426ddbefd8856a9128d,380,0,,
+fd_fixtures,2026-12-17T23:42:49Z,https://www.football-data.co.uk/fixtures.csv,200,3200,c4d6ba2070e883587a93a535278102c9531e8bef6093c9987e730a069a02fa98,9,0,,
+fd_e0_2627,2026-12-17T23:42:49Z,https://www.football-data.co.uk/mmz4281/2627/E0.csv,200,73404,945f5a52692e63ecbb6eb228ef0678b9302571b8328674b7c0d56b4be224a610,150,0,,
+fpl_bootstrap_compact,2026-12-17T23:42:49Z,https://fantasy.premierleague.com/api/bootstrap-static/,200,89950,4bd623a5dba80d98b381b4bd24c419b916be2c8f84dad427658eebd7d1f1c7e0,683,1,snapshots/fpl_bootstrap_compact/fpl_bootstrap_compact_20261217T234249Z.csv,gw=15 finished=True next_deadline=2026-12-19T11:00:00Z
+fpl_fixtures,2026-12-17T23:42:49Z,https://fantasy.premierleague.com/api/fixtures/,200,460914,77098d09cc2884d3f81ad8bd6c1ae0af8624f92206bb2426ddbefd8856a9128d,380,0,,
